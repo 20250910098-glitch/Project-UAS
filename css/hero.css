@@ -1,31 +1,31 @@
-.hero {
-    width: 100%;
-    aspect-ratio: 4 / 1;
+    .hero {
+        width: 100%;
+        aspect-ratio: 4 / 1;
 
-    display: flex;
-    align-items: center;
+        display: flex;
+        align-items: center;
 
-    text-align: left;
+        text-align: left;
 
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
-        url('../asset/img/hero/Landing-image.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-.hero-content {
-    width: 100%;
-    max-width: 600px;
-}
-.hero-content h1 {
-    font-size: clamp(20px, 5vw, 40px);
-    font-weight: 800;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-style: normal;
-    line-height: 1.1;
-    color: whitesmoke;
+        background:
+            linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+            url('../asset/img/hero/Landing-image.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    .hero-content {
+        width: 100%;
+        max-width: 600px;
+    }
+    .hero-content h1 {
+        font-size: clamp(20px, 5vw, 40px);
+        font-weight: 800;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-style: normal;
+        line-height: 1.1;
+        color: whitesmoke;
 
-    margin-top: 150px;
-    margin-left: 100px;
-}
+        margin-top: 150px;
+        margin-left: 100px;
+    }
