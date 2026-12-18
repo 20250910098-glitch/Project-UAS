@@ -5,15 +5,35 @@
     justify-content: space-between;
 
     width: 100%;
-    background-color: #e3e0e0;
-    padding: 15px 5%;
+    min-height: 65px;
+    background-color: #e5e1e1;
+    padding: 8px 3%;
 
-    position: absolute;
-    top: 0;
-    left: 0;
+    position: relative;
+    margin: 0;
     z-index: 1000;
 
     box-sizing: border-box;
+}
+.navbar-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+.navbar-icon span {
+    color: #2346a0;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-left: auto;
+    margin-right: 0;
 }
 .navbar a {
     display: inline-flex;
@@ -22,29 +42,61 @@
 
     text-decoration: none;
     text-align: center;
-    color: #2a15e2;
-    font-size: 20px;
-    font-weight: 600;
+    color: #000000;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: Georgia, serif;
+    width: auto;
+    min-width: 0;
+    height: auto;
+    padding: 7px 22px;
 
-    width: 150px;
-    height: 44px;
-
-    border-radius: 8px;
+    border-radius: 25px;
     border: 2px solid transparent;
 
     box-sizing: border-box;
     transition: 0.3s ease;
 }
 .navbar-icon img {
-    width: 50px;
-    height: 50px;
+    width: 52px;
+    height: 52px;
     object-fit: contain;
 }
 
+.navbar-dropdown {
+    position: relative;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #e3e0e0;
+    min-width: 130px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    padding: 12px 16px;
+    top: 100%;
+    left: 0;
+}
+.navbar-dropdown:hover .dropdown-content {
+    display: block;
+}
+.dropdown-content a {
+    width: max-content;
+    height: auto;
+    padding: 10px;
+    font-size: 16px;
+    white-space: nowrap;
+    text-align: center;
+}
 .navbar a:hover {
-    border-color: #545536;
-    background-color: #545536;
+    border-color: #777b52;
+    background-color: #777b52;
     color: white;
+}
+.navbar-menu > a,
+.navbar-menu > .navbar-dropdown > a {
+    background-color: #56583b;
+    color: #fff;
+    white-space: nowrap;
 }
 .hamburger {
     display: none;
@@ -53,23 +105,45 @@
 /*=========navbar styles untuk di device kecil============*/
 @media screen and (max-width: 768px) {
     .hamburger {
-        display: block;
-        background: none;
-        border: none;
-        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+        border: 2px solid #545536;
+        border-radius: 8px;
+        color: #000000;
         font-size: 28px;
+        font-weight: 700;
+        line-height: 1;
+        width: 44px;
+        height: 44px;
         cursor: pointer;
+        margin-left: auto;
+        transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .hamburger:hover {
+        background-color: #545536;
+        color: #fff;
+    }
+
+    .hamburger:focus-visible {
+        outline: 3px solid #2346a0;
+        outline-offset: 2px;
     }
 
     .navbar-menu {
         display: none;
         flex-direction: column;
+        align-items: stretch;
         position: absolute;
         top: 100%;
-        right: 0;
+        left: 0;
+        right: auto;
         width: 100%;
         padding: 15px 0;
-        background-color: rgba(0, 0, 0, 0.9);
+        background-color: #e3e0e0;
+        margin: 0;
     }
     .navbar:has(.navbar-menu.active) {
         background-color: #e3e0e0;
@@ -78,10 +152,17 @@
     .navbar-menu.active {
         display: flex;
     }
-
+    .dropdown-content {
+        display: none !important;
+    }
     .navbar-menu a {
         width: 100%;
         text-align: center;
         box-sizing: border-box;
+        color: #000;
+    }
+    .navbar-menu > a,
+    .navbar-menu > .navbar-dropdown > a {
+        color: #fff;
     }
 }
