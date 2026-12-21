@@ -1,0 +1,339 @@
+
+/* =====================================
+   RESET CSS
+===================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   BODY DAN HTML
+===================================== */
+html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+/* =====================================
+   CONTAINER UTAMA
+===================================== */
+.container {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* =====================================
+   JUDUL HALAMAN
+===================================== */
+.judul-halaman {
+    font-size: 18px;
+    font-weight: normal;
+    color: #bcbcbc;
+    margin: 20px 2.1% 12px;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+.navbar {
+    width: 100%;
+    min-height: 65px;
+    background-color: #e5e1e1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 8px 3%;
+}
+
+/* =====================================
+   LOGO DAN NAMA DESA
+===================================== */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-icon {
+    width: 55px;
+    height: 55px;
+
+    object-fit: contain;
+    display: block;
+
+    border: none;
+    background: transparent;
+    clip-path: none;
+}
+
+.nama-desa {
+    color: #1648b5;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 15px;
+}
+
+/* =====================================
+   MENU NAVIGASI
+===================================== */
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.menu a {
+    text-decoration: none;
+    background-color: #56583b;
+    color: white;
+
+    font-family: Georgia, serif;
+    font-size: 13px;
+    font-weight: bold;
+
+    padding: 7px 22px;
+    border-radius: 25px;
+
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #777b52;
+}
+
+/* =====================================
+   KONTEN UTAMA
+===================================== */
+.konten {
+    width: 100%;
+    min-height: calc(100vh - 85px);
+    background-color: white;
+
+    padding: 55px 4% 30px;
+}
+
+/* =====================================
+   JUDUL BERITA
+===================================== */
+.judul-berita {
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: black;
+}
+
+/* =====================================
+   DAFTAR KARTU BERITA
+===================================== */
+.daftar-berita {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+
+    width: 100%;
+}
+
+/* =====================================
+   KARTU BERITA
+===================================== */
+.kartu-berita {
+    width: 100%;
+    min-height: 340px;
+
+    border: 1px solid #888;
+    border-radius: 35px;
+
+    padding: 22px 22px 20px;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Georgia, serif;
+}
+
+/* =====================================
+   GAMBAR BERITA
+===================================== */
+.gambar-berita {
+    width: 100%;
+    height: 140px;
+    flex-shrink: 0;
+
+    background-color: white;
+    border-radius: 18px;
+
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   JUDUL SETIAP BERITA
+===================================== */
+.kartu-berita h3 {
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 19px;
+
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   DESKRIPSI BERITA
+===================================== */
+.kartu-berita p {
+    font-size: 13px;
+    line-height: 17px;
+    text-align: left;
+
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   TANGGAL BERITA
+===================================== */
+.tanggal {
+    font-size: 12px;
+    margin-top: auto;
+}
+
+/* =====================================
+   PAGINATION
+===================================== */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 30px;
+}
+
+.pagination a {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #56583b;
+    color: white;
+
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.pagination a:hover {
+    background-color: #777b52;
+}
+
+/* =====================================
+   HALAMAN AKTIF
+===================================== */
+.pagination .aktif {
+    background-color: #56583b;
+}
+
+/* =====================================
+   TOMBOL NEXT
+===================================== */
+.pagination .next {
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+}
+
+/* =====================================
+   RESPONSIVE TABLET
+===================================== */
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        padding: 10px 2%;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu a {
+        padding: 7px 12px;
+        font-size: 11px;
+    }
+
+    .daftar-berita {
+        gap: 18px;
+    }
+
+    .kartu-berita {
+        padding: 16px;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE HP
+===================================== */
+@media screen and (max-width: 600px) {
+
+    .judul-halaman {
+        font-size: 14px;
+        margin: 15px 3% 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        font-size: 10px;
+        padding: 7px 12px;
+    }
+
+    .konten {
+        padding: 35px 5% 25px;
+    }
+
+    .judul-berita {
+        font-size: 21px;
+        margin-bottom: 30px;
+    }
+
+    .daftar-berita {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .kartu-berita {
+        min-height: 320px;
+        padding: 18px;
+    }
+
+    .gambar-berita {
+        height: 160px;
+    }
+
+}
