@@ -1,0 +1,70 @@
+.banner {
+  position: relative;      /* jadi patokan untuk label */
+  max-width: 1100px;     /* lebar gambar saja */
+  margin: 20px auto;    /* otomatis di tengah */
+
+}
+
+.banner img {
+  width: 100%;             /* gambar selebar section */
+  height: 300px;           /* tinggi banner */
+  object-fit: cover;       /* gambar tidak gepeng */
+  border-radius: 20px;
+  display: block;
+}
+
+.tag {
+  position: absolute;      /* label "menempel" di atas gambar */
+  bottom: 10px;            /* jarak dari bawah */
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.tag.kiri  { left: 10px; }
+.tag.kanan { right: 10px; }
+
+.kartu-wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+}
+
+.kartu { 
+  background: #a8c5a0;
+  border-radius: 15px;
+  padding: 12px 20px;
+  text-align: center;
+}
+
+.header-sejarah {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-left: 90px;
+  padding-right: 90px;
+}
+
+.label {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  background: #a8c5a0;
+  padding: 4px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+.isi {
+  max-width: none;
+  margin: 20px 0;
+  padding-left: 90px;
+  padding-right: 90px;
+}
+.isi p {
+  text-align: justify;    /* rata kanan-kiri */
+  line-height: 1.7;
+}
+
