@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Potensi &amp; Wisata — Website Desa Cisantana</title>
+    <!-- 1. Urutan CSS: Font, Bootstrap 5, CSS Tim, lalu css/potensi.css -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/potensi.css" />
+    <script src="script.js" defer></script>
+    <!-- 2. Fungsi fallback global (didefinisikan sebelum <img> dirender) -->
+    <script>
+        window.potensiImageFallback = function (img) {
+            if (!img || img.dataset.fb) return;
+            img.dataset.fb = '1';
+            img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#56583b"/><path d="M0 370L180 210L350 330L540 165L800 320V500H0Z" fill="#3d3f29"/><path d="M0 430L240 290L460 400L650 280L800 390V500H0Z" fill="#777b52"/></svg>');
+        };
+    </script>
+</head>
+
+<body>
+    <!-- 3. Navbar versi tim (Beranda -> index.html, Wisata -> potensi.html) -->
+    <nav class="navbar">
+        <div class="navbar-icon">
+            <img src="asset/img/icon/Logo-Desa-Cisantana.png" alt="Logo Desa Cisantana" />
+            <span>Desa<br />Cisantana</span>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+        <div class="navbar-menu">
+            <a href="index.html">Beranda</a>
+            <div class="navbar-dropdown">
+                <a href="index.html#Profile Desa">Profil Desa</a>
+                <div class="dropdown-content">
+                    <a href="index.html#Sejarah Desa">Sejarah Desa</a><a href="index.html#Visi dan Misi">Visi dan
+                        Misi</a>
+                    <a href="index.html#Wilayah Desa">Wilayah Desa</a><a href="index.html#Data Penduduk">Data
+                        Penduduk</a>
+                    <a href="index.html#Struktur Pemerintahan Desa">Struktur Pemerintahan Desa</a>
+                </div>
+            </div>
+            <div class="navbar-dropdown">
+                <a href="index.html#Lembaga">Lembaga</a>
+                <div class="dropdown-content">
+                    <a href="index.html#Badan Permusyawaratan Desa">Badan Permusyawaratan Desa</a>
+                    <a href="index.html#Lembaga Pemuda">Lembaga Pemuda</a><a href="index.html#Lembaga Wanita">Lembaga
+                        Wanita</a>
+                </div>
+            </div>
+            <a href="index.html#Pelayanan">Pelayanan</a>
+            <a href="index.html#Berita">Berita</a>
+            <a href="potensi.html" aria-current="page">Wisata</a>
+        </div>
+    </nav>
+
+    <main class="potensi-page">
+        <!-- 4. Hero & 3 statistik utama Desa Cisantana (Profil 2025) -->
+        <header class="potensi-hero">
+            <div class="container">
+                <span class="badge rounded-pill border border-light border-opacity-50 px-3 py-2 mb-3">Desa Cisantana •
+                    Kec. Cigugur, Kab. Kuningan</span>
+                <h1 class="display-5 mb-3">Potensi &amp; Wisata Desa Cisantana di Lereng Gunung Ciremai</h1>
+                <p class="lead mb-4 col-lg-8">Pesona alam lereng Gunung Ciremai, mata air alami, wisata religi, hingga
+                    pelestarian seni tradisi Sunda bersama Sanggar Seni Keris Paramenak.</p>
+                <a href="#destinasi-section" class="btn btn-emas rounded-pill px-4 mb-4">Jelajahi Destinasi &amp;
+                    Budaya</a>
+                <div class="row g-3 col-lg-9">
+                    <div class="col-md-4">
+                        <div class="potensi-stat rounded-3 p-3 h-100"><strong class="d-block">700–1.200
+                                mdpl</strong><small class="opacity-75">Luas wilayah 1.828,55 Ha</small></div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="potensi-stat rounded-3 p-3 h-100"><strong class="d-block">6 Dusun</strong><small
+                                class="opacity-75">Cisantana, Ciputri, Malaraman, Palutungan, Sukamanah, Dano</small>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="potensi-stat rounded-3 p-3 h-100"><strong class="d-block">7 Mata Air
+                                Alami</strong><small class="opacity-75">15+ ODTWA lereng Ciremai</small></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 5. Tiga kartu highlight potensi alam & budaya -->
+        <section class="potensi-section">
+            <div class="container">
+                <span class="badge rounded-pill potensi-kicker mb-2">Profil Wilayah 2025</span>
+                <h2 class="potensi-title mb-2">Potensi Alam &amp; Budaya</h2>
+                <p class="text-secondary mb-4">Perpaduan ekologi pegunungan, agrowisata dataran tinggi, dan tradisi
+                    Sunda yang lestari.</p>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <article class="card potensi-card potensi-bar-zaitun rounded-3 shadow-sm h-100 p-4">
+                            <h3 class="h5 potensi-title">Ekosistem Lereng Ciremai</h3>
+                            <p class="small text-secondary mb-0">Ketinggian 700–1.200 mdpl seluas 1.828,55 Ha, lahan
+                                hortikultura 519,98 Ha, dan sapi perah 2.000+ ekor di 6 dusun.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card potensi-card potensi-bar-zaitun rounded-3 shadow-sm h-100 p-4">
+                            <h3 class="h5 potensi-title">Sumber Mata Air &amp; Ekowisata</h3>
+                            <p class="small text-secondary mb-0">7 mata air alami (Ciputri, Dano, Mandala, Kopi Bojong),
+                                15+ ODTWA, dan Embung Cisantana.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card potensi-card potensi-bar-bumi rounded-3 shadow-sm h-100 p-4">
+                            <h3 class="h5 potensi-title">Seni Tradisional &amp; Sanggar</h3>
+                            <p class="small text-secondary mb-0">Karawitan/Degung, Kacapi Suling, Gembyung, Karinding,
+                                Angklung, Calung, Tari Jaipong, dan Pencak Silat via Sanggar Seni Keris Paramenak.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Daftar destinasi wisata & filter kategori (jQuery) -->
+        <section id="destinasi-section" class="potensi-section-alt">
+            <div class="container">
+                <span class="badge rounded-pill potensi-kicker mb-2">Direktori Wisata</span>
+                <h2 class="potensi-title mb-2">Destinasi Wisata &amp; Kesenian Lokal</h2>
+                <p class="text-secondary mb-3">Pilih kategori di bawah untuk menyaring objek wisata, religi, budaya, dan
+                    kesenian Desa Cisantana.</p>
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+                    <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter kategori">
+                        <button type="button" class="btn btn-sm rounded-pill px-3 potensi-filter active"
+                            data-filter="all">Semua</button>
+                        <button type="button" class="btn btn-sm rounded-pill px-3 potensi-filter"
+                            data-filter="Wisata Alam">Wisata Alam</button>
+                        <button type="button" class="btn btn-sm rounded-pill px-3 potensi-filter"
+                            data-filter="Wisata Religi">Wisata Religi</button>
+                        <button type="button" class="btn btn-sm rounded-pill px-3 potensi-filter"
+                            data-filter="Budaya &amp; Adat">Budaya &amp; Adat</button>
+                        <button type="button" class="btn btn-sm rounded-pill px-3 potensi-filter"
+                            data-filter="Kesenian Lokal">Kesenian Lokal</button>
+                    </div>
+                    <small id="potensiCount" class="text-secondary"></small>
+                </div>
+                <div id="potensiGrid" class="row g-4"></div>
+            </div>
+        </section>
+
+        <!-- 7. Modal detail destinasi (Bootstrap 5) -->
+        <div class="modal fade" id="potensiModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content rounded-3 overflow-hidden">
+                    <div class="position-relative">
+                        <img id="modalImg" class="potensi-modal-img" alt="Detail destinasi"
+                            onerror="window.potensiImageFallback(this)" />
+                        <button type="button"
+                            class="btn btn-light btn-sm rounded-pill position-absolute top-0 end-0 m-3 fw-bold"
+                            data-bs-dismiss="modal" aria-label="Tutup">&times;</button>
+                    </div>
+                    <div class="modal-body p-4">
+                        <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                            <span id="modalCat" class="badge rounded-pill badge-alam"></span>
+                            <span id="modalSub" class="potensi-sub"></span>
+                        </div>
+                        <h3 id="modalTitle" class="h4 potensi-title mb-2"></h3>
+                        <p id="modalDesc" class="mb-3"></p>
+                        <div class="row g-2 small mb-3">
+                            <div class="col-md-6">
+                                <div class="potensi-info rounded-3 p-2"><strong
+                                        class="d-block potensi-sub">Lokasi</strong><span id="modalLok"></span></div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="potensi-info rounded-3 p-2"><strong class="d-block potensi-sub">Jam
+                                        Operasional</strong><span id="modalJam"></span></div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="potensi-info rounded-3 p-2"><strong class="d-block potensi-sub">Tiket
+                                        Masuk</strong><span id="modalTiket"></span></div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="potensi-info rounded-3 p-2"><strong
+                                        class="d-block potensi-sub">Fasilitas</strong><span id="modalFasilitas"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer justify-content-between bg-light">
+                        <a id="modalMap" href="#" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-sm btn-outline-secondary rounded-pill px-3">Google Maps</a>
+                        <button type="button" class="btn btn-sm btn-zaitun rounded-pill px-4"
+                            data-bs-dismiss="modal">Tutup</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- SLOT FOOTER TIM: index.html saat ini belum memiliki <footer> (masih proses) -->
+
+    <!-- 8. Library jQuery & Bootstrap 5 JS Bundle -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- 9. Logika jQuery: data lokal, render kartu, filter kategori, modal detail -->
+    <script>
+        $(function () {
+            // Data sementara lokal (Profil Desa Cisantana 2025) — siap diganti sumber JSON/API nanti
+            const dataPotensi = [
+                { id: 'curug-putri', nama: 'Curug Putri Palutungan', kategori: 'Wisata Alam', sub: 'Air Terjun & Hutan Pinus', ringkasan: 'Air terjun alami di kawasan Palutungan lereng Gunung Ciremai yang dikelilingi hutan pinus sejuk.', deskripsi: 'ODTWA unggulan di Dusun Palutungan dengan aliran air terjun jernih di antara tebing batu dan tegakan pinus Taman Nasional Gunung Ciremai.', lokasi: 'Dusun Palutungan, Desa Cisantana', jam: '08.00 – 17.00 WIB', tiket: 'Menyesuaikan pengelola', fasilitas: 'Area Parkir, Mushola, Gazebo, Warung Kuliner', gambar: 'asset/img/potensi/curug-putri.jpg', unggulan: true },
+                { id: 'sukageuri-view', nama: 'Sukageuri View', kategori: 'Wisata Alam', sub: 'Gardu Pandang & Sunrise', ringkasan: 'Gardu pandang perbukitan berlatar Gunung Ciremai, lembah Kuningan, dan kabut pagi.', deskripsi: 'Panorama dataran tinggi Desa Cisantana (700–1.200 mdpl) dengan anjungan kayu, spot swafoto, dan kedai kopi lereng gunung.', lokasi: 'Jl. Palutungan, Desa Cisantana', jam: '06.00 – 18.00 WIB', tiket: 'Menyesuaikan pengelola', fasilitas: 'Gardu Pandang, Spot Swafoto, Kedai Kopi, Parkir', gambar: 'asset/img/potensi/sukageuri-view.jpg', unggulan: true },
+                { id: 'buper-palutungan', nama: 'Buper Palutungan', kategori: 'Wisata Alam', sub: 'Bumi Perkemahan', ringkasan: 'Area kemah luas di tengah hutan pinus untuk keluarga, komunitas, dan outbound.', deskripsi: 'Bumi Perkemahan Palutungan menyediakan lahan tenda teduh dengan akses dekat sumber mata air bersih untuk wisata alam dan edukasi.', lokasi: 'Dusun Palutungan, Desa Cisantana', jam: '24 Jam (Camping)', tiket: 'Menyesuaikan pengelola', fasilitas: 'Area Tenda, Sumber Air Bersih, Mushola, Api Unggun', gambar: 'asset/img/potensi/buper-palutungan.jpg', unggulan: false },
+                { id: 'tenjo-laut', nama: 'Tenjo Laut & PPGC Cadas Poleng', kategori: 'Wisata Alam', sub: 'Hutan Pinus & Panorama', ringkasan: 'Kawasan wisata pinus dengan pemandangan lembah Kuningan hingga Waduk Darma.', deskripsi: 'Menghadirkan gardu pandang keluarga di ketinggian Desa Cisantana dengan panorama hijau Kuningan saat cuaca cerah.', lokasi: 'Kawasan Palutungan, Desa Cisantana', jam: '07.00 – 17.30 WIB', tiket: 'Menyesuaikan pengelola', fasilitas: 'Gardu Pandang, Cadas Poleng, Camping Area, Kantin', gambar: 'asset/img/potensi/tenjo-laut.jpg', unggulan: true },
+                { id: 'gua-maria', nama: 'Gua Maria Sawer Rahmat', kategori: 'Wisata Religi', sub: 'Situs Ziarah & Jalan Salib', ringkasan: 'Kawasan ziarah umat Katolik bernuansa perbukitan asri dan tenang di Desa Cisantana.', deskripsi: 'Memiliki rute Jalan Salib di tengah pepohonan rindang dan menjadi simbol harmoni serta kerukunan warga.', lokasi: 'Sawer Rahmat, Desa Cisantana', jam: '07.00 – 18.00 WIB', tiket: 'Gratis / sukarela', fasilitas: 'Jalur Jalan Salib, Pelataran Doa, Pendopo, Toilet', gambar: 'asset/img/potensi/goa-maria.jpg', unggulan: true },
+                { id: 'ekowisata-cisantana', nama: 'Ekowisata Cisantana (Curug Sawer & Embung)', kategori: 'Wisata Alam', sub: 'Mata Air & Embung Desa', ringkasan: 'Ekowisata berbasis kelestarian 7 mata air alami, Curug Sawer, dan Embung Cisantana.', deskripsi: 'Memadukan Curug Sawer, Embung Cisantana, 7 mata air alami (Ciputri, Dano, Mandala, Kopi Bojong), serta pertanian hortikultura 519,98 Ha.', lokasi: 'Desa Cisantana, Kec. Cigugur', jam: '07.00 – 17.00 WIB', tiket: 'Menyesuaikan desa', fasilitas: 'Embung Cisantana, Curug Sawer, Jalur Mata Air', gambar: 'asset/img/potensi/hero-cisantana.jpg', unggulan: true },
+                { id: 'sanggar-paramenak', nama: 'Sanggar Seni Keris Paramenak', kategori: 'Budaya & Adat', sub: 'Pelestarian Seni Sunda', ringkasan: 'Sanggar budaya lokal pembinaan generasi muda pelestari tradisi Sunda di Desa Cisantana.', deskripsi: 'Menjaga keberlanjutan kesenian dan tradisi masyarakat melalui latihan rutin, pementasan budaya, serta edukasi wisata budaya.', lokasi: 'Desa Cisantana, Kec. Cigugur', jam: 'Sesuai jadwal latihan', tiket: 'Koordinasi sanggar', fasilitas: 'Ruang Latihan, Instrumen Tradisi, Pendopo Pentas', gambar: 'asset/img/potensi/seren-taun.jpg', unggulan: true },
+                { id: 'kesenian-sunda', nama: 'Kesenian Karinding, Gembyung & Tari Jaipong', kategori: 'Kesenian Lokal', sub: 'Musik & Tari Tradisional', ringkasan: 'Karinding, Gembyung, Karawitan/Degung, Kacapi Suling, Angklung, Calung, Tari Jaipong, dan Pencak Silat.', deskripsi: 'Kekayaan seni pertunjukan Sunda yang terus hidup melalui Sanggar Seni Keris Paramenak dalam acara adat dan penyambutan tamu.', lokasi: 'Sanggar Seni Keris Paramenak', jam: 'Sesuai jadwal pentas', tiket: 'Menyesuaikan agenda', fasilitas: 'Pentas Seni, Lokakarya Karinding, Tari Jaipong & Silat', gambar: 'asset/img/potensi/kesenian-sunda.jpg', unggulan: false }
+            ];
+
+            let modal = null;
+
+            // 1. Tentukan warna badge berdasarkan kategori
+            function kelasBadge(k) {
+                if (k === 'Budaya & Adat' || k === 'Kesenian Lokal') return 'badge rounded-pill badge-budaya';
+                return k === 'Wisata Religi' ? 'badge rounded-pill badge-religi' : 'badge rounded-pill badge-alam';
+            }
+
+            // 2. Render kartu destinasi ke grid
+            function renderKartu(filter = 'all') {
+                const list = filter === 'all' ? dataPotensi : dataPotensi.filter(d => d.kategori === filter);
+                $('#potensiCount').text(`Menampilkan ${list.length} dari ${dataPotensi.length} destinasi`);
+                $('#potensiGrid').html(list.map(d => `
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card potensi-card rounded-3 shadow-sm overflow-hidden h-100">
+                            <div class="position-relative">
+                                <img class="potensi-card-img" src="${d.gambar}" alt="${d.nama}" onerror="window.potensiImageFallback(this)" loading="lazy" />
+                                <div class="position-absolute top-0 start-0 end-0 p-2 d-flex justify-content-between">
+                                    <span class="${kelasBadge(d.kategori)}">${d.kategori}</span>
+                                    ${d.unggulan ? '<span class="badge rounded-pill badge-unggulan">Unggulan</span>' : ''}
+                                </div>
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <span class="potensi-sub mb-1">${d.sub}</span>
+                                <h3 class="h5 potensi-title mb-2">${d.nama}</h3>
+                                <p class="small text-secondary mb-2">${d.ringkasan}</p>
+                                <small class="text-muted mb-3">📍 ${d.lokasi}</small>
+                                <div class="mt-auto pt-2 border-top d-flex justify-content-between align-items-center gap-2">
+                                    <small class="text-muted fw-semibold">${d.jam}</small>
+                                    <button type="button" class="btn btn-sm btn-zaitun rounded-pill px-3 btn-detail" data-id="${d.id}">Detail</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>`).join(''));
+            }
+
+            // 3. Filter kategori saat tombol diklik
+            $('.potensi-filter').on('click', function () {
+                $('.potensi-filter').removeClass('active');
+                $(this).addClass('active');
+                renderKartu($(this).data('filter'));
+            });
+
+            // 4. Buka modal detail saat tombol Detail diklik
+            $('#potensiGrid').on('click', '.btn-detail', function () {
+                const d = dataPotensi.find(x => x.id === $(this).data('id'));
+                if (!d) return;
+                $('#modalImg').removeAttr('data-fb').attr({ src: d.gambar, alt: d.nama });
+                $('#modalCat').attr('class', kelasBadge(d.kategori)).text(d.kategori);
+                $('#modalSub').text(d.sub); $('#modalTitle').text(d.nama); $('#modalDesc').text(d.deskripsi);
+                $('#modalLok').text(d.lokasi); $('#modalJam').text(d.jam);
+                $('#modalTiket').text(d.tiket); $('#modalFasilitas').text(d.fasilitas);
+                $('#modalMap').attr('href', 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(d.nama + ', Desa Cisantana, Kuningan'));
+                modal = modal || new bootstrap.Modal(document.getElementById('potensiModal'));
+                modal.show();
+            });
+
+            // 5. Render awal semua destinasi
+            renderKartu();
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+/* ==========================================================================
+   CSS Khusus Halaman Potensi & Wisata (Terisolasi .potensi-page)
+   Urutan muat: Bootstrap 5 -> css/navbar.css -> css/global.css -> css/potensi.css
+   ========================================================================== */
+
+/* 1. Penjaga Navbar Tim agar tidak turun baris karena Bootstrap 5 */
+body > .navbar { flex-wrap: nowrap; }
+body > .navbar .navbar-menu > a[aria-current="page"] {
+  background-color: #777b52; border-color: #545536; color: #fff;
+}
+
+/* 2. Variabel Warna Earth-Tone & Scope Utama */
+.potensi-page {
+  --zaitun-tua: #3d3f29;
+  --zaitun: #56583b;
+  --zaitun-hover: #777b52;
+  --krem: #e3e0e0;
+  --krem-lembut: #f2efea;
+  --border-tipis: #d4cfc5;
+  --bumi: #8b6530;
+  --emas: #dfc082;
+  --teks: #27281d;
+  --font-judul: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --font-teks: Georgia, 'Times New Roman', serif;
+  font-family: var(--font-teks);
+  color: var(--teks);
+  background-color: var(--krem);
+  overflow-x: hidden;
+}
+.potensi-page a { text-decoration: none; }
+
+/* 3. Hero Section dengan Background Foto Desa Cisantana */
+.potensi-page .potensi-hero {
+  background: linear-gradient(rgba(41, 42, 27, 0.82), rgba(69, 71, 47, 0.78)),
+    url('../asset/img/potensi/hero-cisantana.jpg') center / cover no-repeat;
+  color: #f5f5f5;
+  padding: 4rem 0;
+}
+.potensi-page .potensi-hero h1 { font-family: var(--font-judul); font-weight: 800; }
+.potensi-page .potensi-stat {
+  background-color: rgba(242, 239, 234, 0.14);
+  border: 1px solid rgba(242, 239, 234, 0.28);
+}
+
+/* 4. Seksi, Kicker & Judul */
+.potensi-page .potensi-section { padding: 3.5rem 0; background-color: var(--krem); }
+.potensi-page .potensi-section-alt {
+  padding: 3.5rem 0;
+  background-color: var(--krem-lembut);
+  border-top: 1px solid var(--border-tipis);
+}
+.potensi-page .potensi-kicker {
+  font-family: var(--font-judul); font-size: 0.74rem; font-weight: 800;
+  text-transform: uppercase; letter-spacing: 0.1em;
+  color: #545536; background-color: #ebe9e1; border: 1px solid var(--border-tipis);
+}
+.potensi-page .potensi-title { font-family: var(--font-judul); font-weight: 800; color: var(--zaitun-tua); }
+
+/* 5. Tombol Tema Zaitun, Filter & CTA Emas */
+.potensi-page .btn-zaitun,
+.potensi-page .potensi-filter.active { background-color: var(--zaitun); border-color: var(--zaitun); color: #fff; font-weight: 700; }
+.potensi-page .btn-zaitun:hover,
+.potensi-page .potensi-filter:hover { background-color: var(--zaitun-hover); border-color: var(--zaitun-hover); color: #fff; }
+.potensi-page .potensi-filter { background-color: var(--krem-lembut); border: 1px solid var(--border-tipis); color: var(--zaitun-tua); font-weight: 700; }
+.potensi-page .btn-emas { background-color: var(--emas); border-color: var(--emas); color: #2b2c1d; font-weight: 700; }
+.potensi-page .btn-emas:hover { background-color: #ebd19b; border-color: #ebd19b; color: #1f2014; }
+
+/* 6. Kartu Putih, Tinggi Foto Rapi & Badge */
+.potensi-page .potensi-card { background-color: #fff; border: 1px solid var(--border-tipis); }
+.potensi-page .potensi-bar-zaitun { border-top: 3px solid var(--zaitun); }
+.potensi-page .potensi-bar-bumi { border-top: 3px solid var(--bumi); }
+.potensi-page .potensi-card-img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.potensi-page .potensi-modal-img { width: 100%; height: 260px; object-fit: cover; display: block; }
+.potensi-page .potensi-sub { font-family: var(--font-judul); font-size: 0.72rem; font-weight: 700; color: var(--zaitun-hover); text-transform: uppercase; }
+.potensi-page .badge-alam { background-color: rgba(61, 63, 41, 0.9); color: #f5f3ee; }
+.potensi-page .badge-budaya { background-color: rgba(139, 101, 48, 0.92); color: #fff; }
+.potensi-page .badge-religi { background-color: rgba(74, 93, 102, 0.92); color: #fff; }
+.potensi-page .badge-unggulan { background-color: #e7cfa0; color: #3a2a0e; }
+.potensi-page .potensi-info { background-color: var(--krem-lembut); border: 1px solid var(--border-tipis); }
