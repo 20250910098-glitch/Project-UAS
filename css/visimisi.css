@@ -1,0 +1,40 @@
+.vm { font-family: "Frank Ruhl Libre", Georgia, serif; }
+.vm-visi { background: linear-gradient(90deg, #628263, #a0a246); }
+.vm-label { background: #535535; font-size: 15px; white-space: normal; }
+
+.vm-misi-judul { background: linear-gradient(90deg, #628263, #b0bf52); }
+
+.vm-list {
+  counter-reset: misi;
+  background: #b3f7bb;
+}
+
+.vm-list li { counter-increment: misi; color: #000000; }
+
+.vm-list li::before {
+  content: counter(misi);
+  flex: 0 0 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #628263;
+  color: #ffffff;
+  font-size: 22px;
+}
+
+
+
+/* khusus HP */
+@media (max-width: 600px) {
+  body { background-attachment: scroll; }
+  .vm-visi p { font-size: 18px !important; }
+  .vm-label { font-size: 13px; }
+  .vm-list li { font-size: 13px; }
+
+  .vm-list li::before {
+    flex-basis: 34px;
+    height: 34px;
+    font-size: 16px;
+  }
+}

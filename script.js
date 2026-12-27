@@ -1,3 +1,4 @@
+// ===== Menu hamburger =====
 const hamburger = document.querySelector('.hamburger');
 const navbarMenu = document.querySelector('.navbar-menu');
 
@@ -18,3 +19,12 @@ navbarMenu.querySelectorAll('a').forEach(function (link) {
         hamburger.setAttribute('aria-expanded', 'false');
     });
 });
+
+// ===== Klik gambar gunung untuk memperbesar =====
+const fotoGunung = document.getElementById("foto-gunung");
+const fotoBesar = document.getElementById("foto-besar");
+
+if (fotoGunung && fotoBesar) {
+  fotoGunung.addEventListener("click", () => fotoBesar.showModal());
+  fotoBesar.addEventListener("click", () => fotoBesar.close());
+}
