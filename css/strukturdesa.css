@@ -48,3 +48,5 @@ main { margin-top: 20px; }
 
 /* Foto kecil di kartu agar bagian kepala tidak terpotong */
 .foto img { object-fit: cover; object-position: top center; }
+
+body { background: #fff !important; }
