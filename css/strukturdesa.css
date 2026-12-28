@@ -1,0 +1,52 @@
+#bagan { font-family: Poppins, Arial, sans-serif; text-size-adjust: 100%; }
+#fit { overflow: hidden; background: #fff; }
+#bagan { position: relative; width: 1120px; height: 670px; transform-origin: 0 0;
+  background: radial-gradient(circle at 15% 10%, #e3f0e7, #fff 55%); }
+#bagan svg { position: absolute; inset: 0; fill: none; stroke: #111; stroke-width: 2.5; }
+
+/* Kartu perangkat desa */
+.c { position: absolute; display: flex; gap: 12px; align-items: center; height: 92px;
+  padding: 8px 14px; background: #cbd3dd; border: 2px solid #222; border-radius: 14px;
+  box-shadow: 6px 8px 12px #0004; }
+.c.up { flex-direction: column; justify-content: flex-start; height: 158px; gap: 6px;
+  padding: 8px 6px; text-align: center; }
+#bagan small { display: block; font-size: 11px; line-height: 1.3; }
+#bagan b { display: block; font-size: 13px; line-height: 1.3; }
+
+/* Foto yang bisa diklik */
+.foto { border: 4px solid var(--w); border-radius: 50%; padding: 0; width: 72px; height: 72px;
+  flex: none; overflow: hidden; background: none; cursor: pointer; transition: transform .2s; }
+.foto img { width: 100%; height: 100%; object-fit: cover; }
+.foto:hover, .foto:focus-visible { transform: scale(1.12); box-shadow: 0 0 0 4px #facc15; }
+#detail #foto { width: 180px; height: 180px; object-fit: cover; }
+
+/* Warna sesuai jabatan */
+.kades { --w: #c81e1e; }
+.sek   { --w: #14208a; }
+.kaur  { --w: #15803d; }
+.kasi  { --w: #b7791f; }
+.kadus { --w: #3b47d6; }
+
+@media (prefers-reduced-motion: reduce) { .foto { transition: none; } }
+
+#bagan .judul { margin: 0; position: absolute; left: 24px; top: 28px; font-size: 22px; font-weight: 700; line-height: 1.4; color: #111; }
+.c { color: #111; }
+
+main { margin-top: 20px; }
+.judul-atas { text-align: center; font-size: clamp(18px, 4vw, 30px);
+  font-weight: 700; color: #111; margin-bottom: 20px; }
+#fit, #bagan { background: transparent; }
+
+/* Foto di pop-up tampil utuh */
+#detail #foto {
+  width: 100%;
+  height: auto;
+  max-height: 60vh;
+  object-fit: contain;
+  border-radius: 12px !important;
+}
+
+/* Foto kecil di kartu agar bagian kepala tidak terpotong */
+.foto img { object-fit: cover; object-position: top center; }
+
+body { background: #fff !important; }
