@@ -14,8 +14,8 @@ $(document).ready(function () {
             sub: "Air Terjun & Hutan Pinus",
             deskripsi: "Curug Putri Palutungan merupakan salah satu Objek Daya Tarik Wisata Alam (ODTWA) unggulan di Dusun Palutungan, Desa Cisantana, Kecamatan Cigugur. Aliran air terjun yang jernih mengalir di antara tebing batu dan tegakan pinus kawasan Taman Nasional Gunung Ciremai.",
             lokasi: "Dusun Palutungan, Desa Cisantana, Kec. Cigugur, Kab. Kuningan",
-            jam: "08.00 – 17.00 WIB",
-            tiket: "Menyesuaikan tarif resmi pengelola",
+            jam: "08.00 – 16.00 WIB",
+            tiket: "Rp20.000 (hari kerja) / Rp25.000 (hari libur & akhir pekan)",
             fasilitas: [
                 "Area parkir kendaraan",
                 "Mushola dan toilet",
@@ -30,8 +30,8 @@ $(document).ready(function () {
             sub: "Gardu Pandang & Sunrise",
             deskripsi: "Sukageuri View menawarkan panorama dataran tinggi Desa Cisantana (700–1.200 mdpl) dari titik pandang perbukitan yang tertata rapi. Pengunjung kerap datang sejak pagi untuk menikmati matahari terbit, berswafoto di anjungan kayu, dan bersantai di kedai kopi lereng gunung.",
             lokasi: "Jl. Palutungan, Desa Cisantana, Kec. Cigugur, Kab. Kuningan",
-            jam: "06.00 – 18.00 WIB",
-            tiket: "Menyesuaikan tarif resmi pengelola",
+            jam: "24 Jam",
+            tiket: "Rp15.000",
             fasilitas: [
                 "Gardu pandang lereng Gunung Ciremai",
                 "Spot swafoto anjungan kayu",
@@ -46,8 +46,8 @@ $(document).ready(function () {
             sub: "Bumi Perkemahan Hutan Pinus",
             deskripsi: "Bumi Perkemahan (Buper) Palutungan di Dusun Palutungan menjadi pilihan favorit kegiatan berkemah di Kabupaten Kuningan. Hamparan tegakan pinus yang teduh, lahan berkontur rapi, dan akses dekat sumber mata air bersih menjadikannya ideal untuk wisata alam dan edukasi.",
             lokasi: "Dusun Palutungan, Desa Cisantana, Kec. Cigugur, Kab. Kuningan",
-            jam: "24 Jam (Area Perkemahan)",
-            tiket: "Menyesuaikan tarif resmi pengelola",
+            jam: "24 Jam",
+            tiket: "Rp20.000 (hari kerja) / Rp25.000 (hari libur & akhir pekan)",
             fasilitas: [
                 "Area tenda luas di hutan pinus",
                 "Akses sumber air bersih",
@@ -57,16 +57,16 @@ $(document).ready(function () {
             gambar: "asset/img/potensi/buper-palutungan.jpg"
         },
         "tenjo-laut": {
-            nama: "Tenjo Laut & PPGC Cadas Poleng",
+            nama: "Tenjo Laut",
             kategori: "Wisata Alam",
             sub: "Hutan Pinus & Panorama Alam",
-            deskripsi: "Tenjo Laut dan PPGC Cadas Poleng menghadirkan suasana hutan pinus yang tenang dengan beragam gardu pandang dan area rekreasi keluarga di ketinggian Desa Cisantana. Saat cuaca cerah, pengunjung dapat menyaksikan bentang hijau Kuningan hingga siluet Waduk Darma di kejauhan.",
+            deskripsi: "Tenjo Laut menghadirkan suasana hutan pinus yang tenang dengan beragam gardu pandang dan area rekreasi keluarga di ketinggian Desa Cisantana. Saat cuaca cerah, pengunjung dapat menyaksikan bentang hijau Kuningan hingga siluet Waduk Darma di kejauhan.",
             lokasi: "Kawasan Palutungan, Desa Cisantana, Kec. Cigugur, Kab. Kuningan",
-            jam: "07.00 – 17.30 WIB",
-            tiket: "Menyesuaikan tarif resmi pengelola",
+            jam: "Reguler 08.00 – 18.00 WIB; area camping & glamping 24 jam",
+            tiket: "Rp20.000 (hari kerja) / Rp25.000 (hari libur & akhir pekan)",
             fasilitas: [
                 "Gardu pandang lembah Kuningan",
-                "Spot panorama Cadas Poleng",
+                "Spot panorama lereng Gunung Ciremai",
                 "Area berkemah keluarga",
                 "Kantin dan area parkir"
             ],
@@ -78,8 +78,8 @@ $(document).ready(function () {
             sub: "Situs Ziarah & Jalan Salib",
             deskripsi: "Gua Maria Sawer Rahmat berada di perbukitan hijau Desa Cisantana dengan rute Jalan Salib yang tertata di tengah pepohonan rindang. Tempat ini menjadi destinasi wisata religi yang ramai dikunjungi peziarah dari berbagai daerah sekaligus simbol harmoni dan kerukunan warga.",
             lokasi: "Kawasan Sawer Rahmat, Desa Cisantana, Kec. Cigugur, Kab. Kuningan",
-            jam: "07.00 – 18.00 WIB",
-            tiket: "Gratis / sumbangan sukarela",
+            jam: "24 Jam",
+            tiket: "Gratis",
             fasilitas: [
                 "Jalur Jalan Salib yang rindang",
                 "Pelataran doa yang tenang",
@@ -89,15 +89,14 @@ $(document).ready(function () {
             gambar: "asset/img/potensi/goa-maria.jpg"
         },
         "ekowisata-cisantana": {
-            nama: "Ekowisata Cisantana (Curug Sawer & Embung)",
+            nama: "Ekowisata Cisantana (Curug Sawer)",
             kategori: "Wisata Alam",
-            sub: "Mata Air Alami & Embung Desa",
-            deskripsi: "Ekowisata Cisantana memadukan pesona Curug Sawer dan Embung Cisantana dengan terjaganya 7 mata air alami desa seperti Mata Air Ciputri, Dano, Mandala, dan Kopi Bojong. Kawasan ini menjadi ruang edukasi konservasi air dan lanskap pertanian hortikultura 519,98 Ha.",
+            sub: "Mata Air Alami & Curug Sawer",
+            deskripsi: "Ekowisata Cisantana memadukan pesona Curug Sawer dengan terjaganya 7 mata air alami desa seperti Mata Air Ciputri, Dano, Mandala, dan Kopi Bojong. Kawasan ini menjadi ruang edukasi konservasi air dan lanskap pertanian hortikultura 519,98 Ha.",
             lokasi: "Desa Cisantana, Kec. Cigugur, Kab. Kuningan",
-            jam: "07.00 – 17.00 WIB",
-            tiket: "Menyesuaikan ketentuan desa",
+            jam: "09.00 – 17.00",
+            tiket: "Rp10.000 / orang",
             fasilitas: [
-                "Embung Cisantana",
                 "Aliran air terjun Curug Sawer",
                 "Jalur ekowisata 7 mata air alami",
                 "Ruang edukasi pertanian hortikultura"
@@ -111,7 +110,7 @@ $(document).ready(function () {
             deskripsi: "Masyarakat Desa Cisantana melestarikan kekayaan seni pertunjukan Sunda melalui Sanggar Seni Keris Paramenak, mulai dari instrumen bambu Karinding, Angklung, dan Calung hingga Karawitan/Degung, Kacapi Suling, Gembyung, Tari Jaipong, serta Pencak Silat dalam berbagai acara adat.",
             lokasi: "Sanggar Seni Keris Paramenak, Desa Cisantana",
             jam: "Berdasarkan jadwal pentas & acara adat",
-            tiket: "Menyesuaikan agenda pentas desa",
+            tiket: "Gratis",
             fasilitas: [
                 "Pementasan Karinding, Angklung & Calung",
                 "Karawitan/Degung & Kacapi Suling",
