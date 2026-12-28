@@ -1,2 +1,5 @@
 # Qoder local settings
 .qoder/
+# Local environment
+.env
+.env.local

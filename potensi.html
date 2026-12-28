@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="css/potensi.css">
 
     <!-- Script tombol hamburger navbar tim -->
-    <script src="script.js" defer></script>
+    <script src="js/script.js" defer></script>
 
     <!-- Fallback gambar global (didefinisikan sebelum tag <img> dirender) -->
     <script>
@@ -38,41 +38,44 @@
             img.src = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
         };
     </script>
-</head>
+        <link rel="stylesheet" href="css/footer.css" />
+    </head>
 
 <body>
     <!-- Navbar versi terbaru tim (Beranda -> index.html, Wisata -> potensi.html) -->
     <nav class="navbar">
-        <div class="navbar-icon">
-            <img src="asset/img/icon/Logo-Desa-Cisantana.png" alt="Logo Desa Cisantana">
-            <span>Desa<br>Cisantana</span>
-        </div>
-        <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
-        <div class="navbar-menu">
-            <a href="index.html">Beranda</a>
-            <div class="navbar-dropdown">
-                <a href="index.html#Profile Desa">Profil Desa</a>
-                <div class="dropdown-content">
-                    <a href="index.html#Sejarah Desa">Sejarah Desa</a>
-                    <a href="index.html#Visi dan Misi">Visi dan Misi</a>
-                    <a href="index.html#Wilayah Desa">Wilayah Desa</a>
-                    <a href="index.html#Data Penduduk">Data Penduduk</a>
-                    <a href="index.html#Struktur Pemerintahan Desa">Struktur Pemerintahan Desa</a>
-                </div>
+            <div class="navbar-icon">
+                <img src="asset/img/icon/Logo-Desa-Cisantana.png" alt="Logo Desa Cisantana" />
+                <span>Desa<br />Cisantana</span>
             </div>
-            <div class="navbar-dropdown">
-                <a href="index.html#Lembaga">Lembaga</a>
-                <div class="dropdown-content">
-                    <a href="index.html#Badan Permusyawaratan Desa">Badan Permusyawaratan Desa</a>
-                    <a href="index.html#Lembaga Pemuda">Lembaga Pemuda</a>
-                    <a href="index.html#Lembaga Wanita">Lembaga Wanita</a>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                ☰
+            </button>
+            <div class="navbar-menu">
+                <a href="index.html">Beranda</a>
+                <div class="navbar-dropdown">
+                    <a href="#Profile Desa">Profil Desa</a>
+                    <div class="dropdown-content">
+                        <a href="sejarahdesa.html">Sejarah Desa</a>
+                        <a href="visi-misi.html">Visi dan Misi</a>
+                        <a href="wilayahdesa.html">Wilayah Desa</a>
+                        <a href="data.html">Data Penduduk</a>
+                        <a href="strukturdesa.html">Struktur Pemerintahan Desa</a>
+                    </div>
                 </div>
+                <div class="navbar-dropdown">
+                    <a href="lembaga.html">Lembaga</a>
+                    <div class="dropdown-content">
+                        <a href="lembaga.html">Badan Permusyawaratan Desa</a>
+                        <a href="lembaga.html">Lembaga Pemuda</a>
+                        <a href="lembaga.html">Lembaga Wanita</a>
+                    </div>
+                </div>
+                <a href="pelayanan.html">Pelayanan</a>
+                <a href="berita.html">Berita</a>
+                <a href="potensi.html">Wisata</a>
             </div>
-            <a href="index.html#Pelayanan">Pelayanan</a>
-            <a href="index.html#Berita">Berita</a>
-            <a href="potensi.html" aria-current="page">Wisata</a>
-        </div>
-    </nav>
+        </nav>
 
     <main class="potensi-page">
         <!-- Hero Section & 3 Statistik Resmi 2025 -->
@@ -475,6 +478,25 @@
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/potensi.js"></script>
-</body>
+        <footer class="footer">
+                    <div class="footer-container">
+                        <div class="footer-contact">
+                            <h4><a href="mailto:email@example.com">email@example.com</a></h4>
+                            <h4>082123456789</h4>
+                        </div>
+                        <div class="footer-address">
+                            <h4>
+                                Jalan Desa Cisantana No. 01, Cisantana<br />
+                                Kecamatan Cigugur, Kabupaten Kuningan<br />
+                                Jawa Barat 45552
+                            </h4>
+                        </div>
+                        <div class="footer-copyright">
+                            <p>© 2026 Pemerintah Desa Cisantana. All Rights Reserved.</p>
+                            <p>Dikembangkan sebagai bagian dari Tugas Akhir Mata Kuliah Web Design.</p>
+                        </div>
+                    </div>
+                </footer>
+    </body>
 
 </html>
