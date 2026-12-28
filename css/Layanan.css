@@ -1,0 +1,142 @@
+:root {
+    --hijau-tua: #5b8a6b;
+    --hijau-lime: #a9bf4f;
+    --olive-teks: #7a8f5a;
+    --teks: #2b2b2b;
+    --garis: #e2e2e2;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Lora", Georgia, serif;
+    color: var(--teks);
+    background: #f4f4f1;
+}
+
+.page {
+    width: 100%;
+    background: #fff;
+    min-height: 100vh;
+}
+
+
+.hero {
+    padding: 60px 8%;
+    background: linear-gradient(90deg, var(--hijau-tua), #9ba545);
+}
+
+.hero h1 {
+    color: #fff;
+    font-size: 2rem;
+    line-height: 1.15;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+main {
+    padding: 40px 8% 60px;
+}
+
+main h2 {
+    color: var(--olive-teks);
+    font-size: 1.4rem;
+    margin: 0 0 14px 2px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 52px;
+    align-items: start;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.card {
+    border: 1px solid var(--garis);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.card summary {
+    list-style: none;
+    cursor: pointer;
+    position: relative;
+    padding: 10px 44px 10px 12px;
+    color: #fff;
+    background: linear-gradient(90deg, var(--hijau-tua), var(--hijau-lime));
+}
+
+.card summary::-webkit-details-marker {
+    display: none;
+}
+
+.card summary .judul {
+    display: block;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.card summary small {
+    display: block;
+    font-size: 0.68rem;
+    opacity: 0.9;
+}
+
+.card summary::after {
+    content: "";
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+    transform: translateY(-70%) rotate(45deg);
+    transition: transform 0.2s;
+}
+
+.card[open] summary::after {
+    transform: translateY(-30%) rotate(-135deg);
+}
+
+.isi {
+    padding: 8px 12px 14px;
+    font-size: 0.72rem;
+    line-height: 1.6;
+}
+
+.isi h3 {
+    font-size: 0.72rem;
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+.isi ul {
+    list-style: none;
+    padding-left: 14px;
+}
+
+.isi li::before {
+    content: "•";
+    margin-right: 8px;
+}
+
+.card[open] .isi {
+    animation: muncul 0.25s ease;
+}
+
+@keyframes muncul {
+    from { opacity: 0; transform: translateY(-6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}

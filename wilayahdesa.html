@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peta Wilayah Desa Cisantana</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/wilayahdesa.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+        <nav class="navbar">
+        <div class="navbar-icon">
+            <img src="asset/img/icon/Logo-Desa-Cisantana.png" alt="Logo Desa Cisantana">
+            <span>Desa<br>Cisantana</span>
+        </div>
+        <button class="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">☰</button>
+        <div class="navbar-menu">
+            <a href="index.html">Beranda</a>
+            <div class="navbar-dropdown">
+                <a href="index.html#profil-desa">Profil Desa</a>
+                <div class="dropdown-content">
+                    <a href="sejarahdesa.html">Sejarah Desa</a>
+                    <a href="visi-misi.html">Visi dan Misi</a>
+                    <a href="wilayahdesa.html">Wilayah Desa</a>
+                    <a href="data.html">Data Penduduk</a>
+                    <a href="strukturdesa.html">Struktur Pemerintahan Desa</a>
+                </div>
+            </div>
+            <div class="navbar-dropdown">
+                <a href="index.html#lembaga">Lembaga</a>
+                <div class="dropdown-content">
+                    <a href="index.html#bpd">Badan Permusyawaratan Desa</a>
+                    <a href="index.html#lembaga-pemuda">Lembaga Pemuda</a>
+                    <a href="index.html#lembaga-wanita">Lembaga Wanita</a>
+                </div>
+            </div>
+            <a href="pelayanan.html">Pelayanan</a>
+            <a href="index.html#berita">Berita</a>
+            <a href="index.html#wisata">Wisata</a>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="hero-content">
+            <h1>Peta Wilayah <span>Desa Cisantana</span></h1>
+            <p class="hero-description">Jelajahi bentang wilayah dan kenali lingkungan Desa Cisantana melalui peta interaktif.</p>
+            <div class="hero-stats" aria-label="Ringkasan wilayah">
+                <div class="hero-stat"><strong>1.828.55</strong><span>Ha luas wilayah</span></div>
+                <span class="stat-divider" aria-hidden="true"></span>
+                <div class="hero-stat"><strong>6</strong><span>dusun</span></div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="map-section" aria-labelledby="map-title">
+            <div class="section-heading">
+                <div>
+                    <p class="section-kicker">JELAJAHI DESA</p>
+                    <h2 id="map-title">Kenali wilayahnya</h2>
+                    <p class="section-description">Lihat lokasi Desa Cisantana dan batas wilayah di sekitarnya.</p>
+                </div>
+            </div>
+
+            <div class="map-layout">
+                <section class="map-card" aria-label="Peta satelit Desa Cisantana">
+                    <div class="map-card-header">
+                        <span class="map-indicator" aria-hidden="true"></span>
+                        <div class="map-card-title">
+                            <strong>Peta satelit</strong>
+                            <span>Desa Cisantana, Cigugur</span>
+                        </div>
+                        <span class="map-badge">PETA INTERAKTIF</span>
+                    </div>
+                    <iframe class="peta" src="https://maps.google.com/maps?q=Desa+Cisantana+Cigugur+Kuningan&amp;t=k&amp;z=15&amp;output=embed"
+                        title="Peta satelit Desa Cisantana"
+                        loading="lazy"
+                        allowfullscreen></iframe>
+                </section>
+
+                <aside class="region-card" aria-labelledby="region-title">
+                    <div class="region-card-heading">
+                        <p class="section-kicker">SEKITAR CISANTANA</p>
+                        <h2 id="region-title">Batas wilayah</h2>
+                    </div>
+                    <div class="boundary-list">
+                        <div class="boundary-item">
+                            <span class="direction">U</span>
+                            <div><small>UTARA</small><strong>
+                                <ul>Desa Sukamukti Kecamatan Jalaksana</ul> 
+                                <ul>Desa Ragawacana Kecamatan Kramatmulya</ul>
+                                <ul>Desa Pajambon Kecamatan Kramatmulya</ul>
+                                <ul>Desa Gunung Keling Kecamatan Cigugur</ul>
+                            </strong></div>
+                        </div>
+
+                        <div class="boundary-item">
+                            <span class="direction">T</span>
+                            <div><small>TIMUR</small><strong>
+                                <ul> Kelurahan Cipari Kecamatan Cigugur</ul>
+                                <ul> Kelurahan Cigugur Kecamatan Cigugur</ul>
+                            </strong></div>
+                        </div>
+
+                        <div class="boundary-item">
+                            <span class="direction">T</span>
+                            <div><small>TENGGARA</small><strong>Desa Cileuleuy Kecamatan Cigugur</strong></div>
+                        </div>
+
+                        <div class="boundary-item">
+                            <span class="direction">S</span>
+                            <div><small>SELATAN</small><strong>Desa Babakan Mulya Kecamatan Cigugur</strong></div>
+                        </div>
+
+                        <div class="boundary-item">
+                            <span class="direction">BD</span>
+                            <div><small>BARAT DAYA</small><strong>
+                                <ul>Desa Puncak Kecamatan Cigugur</ul>
+                                <ul>Desa Sagarahiang Kecamatan Darma</ul>
+                            </strong></div>
+                        </div>
+
+                        <div class="boundary-item">
+                            <span class="direction">B</span>
+                            <div><small>BARAT</small><strong>Kabupaten Majalengka</strong></div>
+                        </div>
+
+                        
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
