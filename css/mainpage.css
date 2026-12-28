@@ -1,0 +1,181 @@
+/* Styles khusus konten halaman utama. Navbar dan hero tetap memakai stylesheet lama. */
+.mainpage-content {
+    color: #30312b;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.mainpage-container {
+    width: min(1100px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.mainpage-about {
+    padding: 36px 0 40px;
+    background: #e7e7e4;
+}
+
+.mainpage-about p {
+    max-width: 900px;
+    margin: 14px 0 0;
+    color: #55564e;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.mainpage-label,
+.mainpage-button {
+    display: inline-flex;
+    align-items: center;
+    border: 0;
+    border-radius: 999px;
+    background: #626447;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.mainpage-label {
+    padding: 9px 18px;
+}
+
+.mainpage-news {
+    padding: 56px 0 62px;
+    background: #f8f8f5;
+}
+
+.mainpage-section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 26px;
+}
+
+.mainpage-eyebrow,
+.mainpage-card-label {
+    color: #777957;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.mainpage-section-heading h2 {
+    margin: 8px 0 5px;
+    color: #34352f;
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.mainpage-section-heading p {
+    margin: 0;
+    color: #72736c;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.mainpage-button {
+    flex-shrink: 0;
+    gap: 8px;
+    padding: 11px 17px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.mainpage-button:hover {
+    background: #4f5138;
+    color: #fff;
+    transform: translateY(-1px);
+}
+
+.mainpage-news-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(260px, 0.9fr);
+    gap: 20px;
+}
+
+.mainpage-news-card {
+    min-height: 218px;
+    padding: 25px 27px;
+    border: 1px solid rgba(67, 68, 53, 0.08);
+    border-radius: 16px;
+}
+
+.mainpage-news-empty {
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(39, 40, 32, 0.04);
+}
+
+.mainpage-news-card h3 {
+    margin: 10px 0 12px;
+    color: #36372f;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.mainpage-news-empty-title {
+    margin: 0 0 6px;
+    color: #494a43;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.mainpage-muted,
+.mainpage-topic p {
+    margin: 0;
+    color: #777870;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.mainpage-topics {
+    background: #edeee5;
+}
+
+.mainpage-topics h3 {
+    margin: 0 0 13px;
+    font-size: 17px;
+}
+
+.mainpage-topic {
+    padding: 12px 0;
+    border-top: 1px solid rgba(77, 79, 57, 0.13);
+}
+
+.mainpage-topic h4 {
+    margin: 0 0 4px;
+    color: #484a37;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+@media (max-width: 700px) {
+    .mainpage-container {
+        width: min(100% - 32px, 560px);
+    }
+
+    .mainpage-about {
+        padding: 30px 0;
+    }
+
+    .mainpage-news {
+        padding: 42px 0;
+    }
+
+    .mainpage-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+        margin-bottom: 21px;
+    }
+
+    .mainpage-news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mainpage-news-card {
+        min-height: 0;
+        padding: 22px;
+    }
+}

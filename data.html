@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="css/navbar.css" />
+        <link rel="stylesheet" href="css/global.css" />
+        <link rel="stylesheet" href="css/mainpage.css" />
+        <link rel="stylesheet" href="css/infografis.css" />
+        <link rel="stylesheet" href="css/footer.css" />
+        <script src="script.js" defer></script>
+        <script src="infografis.js" defer></script>
+        <title>Data Desa Cisantana</title>
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="navbar-icon">
+                <img src="asset/img/icon/Logo-Desa-Cisantana.png" alt="Logo Desa Cisantana" />
+                <span>Desa<br />Cisantana</span>
+            </div>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                ☰
+            </button>
+            <div class="navbar-menu">
+                <a href="index.html">Beranda</a>
+                <div class="navbar-dropdown">
+                    <a href="#Profile Desa">Profil Desa</a>
+                    <div class="dropdown-content">
+                        <a href="sejarahdesa.html">Sejarah Desa</a>
+                        <a href="visi-misi.html">Visi dan Misi</a>
+                        <a href="peta-wilayah.html">Wilayah Desa</a>
+                        <a href="#Data Penduduk">Data Penduduk</a>
+                        <a href="strukturdesa.html">Struktur Pemerintahan Desa</a>
+                    </div>
+                </div>
+                <div class="navbar-dropdown">
+                    <a href="#Lembaga">Lembaga</a>
+                    <div class="dropdown-content">
+                        <a href="#Badan Permusyawaratan Desa">Badan Permusyawaratan Desa</a>
+                        <a href="#Lembaga Pemuda">Lembaga Pemuda</a>
+                        <a href="#Lembaga Wanita">Lembaga Wanita</a>
+                    </div>
+                </div>
+                <a href="layanan.html">Pelayanan</a>
+                <a href="#Berita">Berita</a>
+                <a href="#Wisata">Wisata</a>
+            </div>
+        </nav>
+
+        <main class="infografis-content">
+            <div class="infografis-container">
+                <section class="infografis-hero">
+                    <h1>Infografis Desa Cisantana</h1>
+                    <p class="infografis-description">
+                        Menyajikan gambaran kondisi kependudukan dan karakteristik masyarakat Desa
+                        Cisantana melalui data jumlah penduduk, wilayah dusun, tingkat pendidikan,
+                        serta mata pencaharian.
+                    </p>
+                </section>
+
+                <!-- Infografis card -->
+                <div class="infografis-grid">
+                    <div class="infografis-card active" data-tab="tab-jumlah">
+                        <span class="card-title-single">Jumlah Penduduk</span>
+                    </div>
+
+                    <div class="infografis-card" data-tab="tab-dusun">
+                        <span class="card-title-bold">Infografis</span>
+                        <span class="card-title-bold">Dusun</span>
+                    </div>
+
+                    <div class="infografis-card" data-tab="tab-pendidikan">
+                        <span class="card-title-bold">Infografis</span>
+                        <span class="card-title-bold">Pendidikan</span>
+                    </div>
+
+                    <div class="infografis-card" data-tab="tab-profesi">
+                        <span class="card-title-bold">Data</span>
+                        <span class="card-title-bold">Profesi</span>
+                    </div>
+                </div>
+
+                <!-- Content Jumlah Penduduk -->
+                <div class="infografis-detail-card" id="tab-jumlah">
+                    <h2>Total Penduduk</h2>
+                    <div class="data-row-list">
+                        <div class="data-row">
+                            <span class="data-label">Laki-laki</span>
+                            <span class="data-value">3.826</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Perempuan</span>
+                            <span class="data-value">3.647</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Infografis Dusun  -->
+                <div class="infografis-detail-card tab-hidden" id="tab-dusun">
+                    <h2>Infografis Dusun</h2>
+                    <div class="dusun-grid">
+                        <button
+                            type="button"
+                            class="dusun-card active"
+                            data-dusun="dusun-cisantana"
+                        >
+                            <span class="dusun-card-label">Dusun</span>
+                            <span class="dusun-card-name">Cisantana</span>
+                        </button>
+                        <button type="button" class="dusun-card" data-dusun="dusun-palutungan">
+                            <span class="dusun-card-label">Dusun</span>
+                            <span class="dusun-card-name">Palutungan</span>
+                        </button>
+                        <button type="button" class="dusun-card" data-dusun="dusun-malaraman">
+                            <span class="dusun-card-label">Dusun</span>
+                            <span class="dusun-card-name">Malaraman</span>
+                        </button>
+                        <button type="button" class="dusun-card" data-dusun="dusun-ciputri">
+                            <span class="dusun-card-label">Dusun</span>
+                            <span class="dusun-card-name">Ciputri</span>
+                        </button>
+                        <button type="button" class="dusun-card" data-dusun="dusun-sukamanah">
+                            <span class="dusun-card-label">Dusun</span>
+                            <span class="dusun-card-name">Sukamanah</span>
+                        </button>
+                        <button type="button" class="dusun-card" data-dusun="dusun-dano">
+                            <span class="dusun-card-label">Dusun</span>
+                            <span class="dusun-card-name">Dano</span>
+                        </button>
+                    </div>
+
+                    <!-- Data Penduduk perdusun -->
+                    <!-- Cisantana -->
+                    <div class="dusun-detail active" id="dusun-cisantana">
+                        <h3>Dusun Cisantana</h3>
+                        <div class="data-row-list">
+                            <div class="data-row">
+                                <span class="data-label">Jumlah Penduduk</span>
+                                <span class="data-value">1451</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Laki-laki</span>
+                                <span class="data-value">720</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Perempuan</span>
+                                <span class="data-value">731</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Jumlah RT</span>
+                                <span class="data-value">9</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Palutungan -->
+                    <div class="dusun-detail dusun-hidden" id="dusun-palutungan">
+                        <h3>Dusun Palutungan</h3>
+                        <div class="data-row-list">
+                            <div class="data-row">
+                                <span class="data-label">Jumlah Penduduk</span>
+                                <span class="data-value">1245</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Laki-laki</span>
+                                <span class="data-value">647</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Perempuan</span>
+                                <span class="data-value">598</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Jumlah RT</span>
+                                <span class="data-value">7</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Malaraman -->
+                    <div class="dusun-detail dusun-hidden" id="dusun-malaraman">
+                        <h3>Dusun Malaraman</h3>
+                        <div class="data-row-list">
+                            <div class="data-row">
+                                <span class="data-label">Jumlah Penduduk</span>
+                                <span class="data-value">1381</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Laki-laki</span>
+                                <span class="data-value">688</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Perempuan</span>
+                                <span class="data-value"></span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Jumlah RT</span>
+                                <span class="data-value">10</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Ciputri -->
+                    <div class="dusun-detail dusun-hidden" id="dusun-ciputri">
+                        <h3>Dusun Ciputri</h3>
+                        <div class="data-row-list">
+                            <div class="data-row">
+                                <span class="data-label">Jumlah Penduduk</span>
+                                <span class="data-value">565</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Laki-laki</span>
+                                <span class="data-value">286</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Perempuan</span>
+                                <span class="data-value"></span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Jumlah RT</span>
+                                <span class="data-value">6</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Sukamanah -->
+                    <div class="dusun-detail dusun-hidden" id="dusun-sukamanah">
+                        <h3>Dusun Sukamanah</h3>
+                        <div class="data-row-list">
+                            <div class="data-row">
+                                <span class="data-label">Jumlah Penduduk</span>
+                                <span class="data-value">1622</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Laki-laki</span>
+                                <span class="data-value">836</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Perempuan</span>
+                                <span class="data-value"></span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Jumlah RT</span>
+                                <span class="data-value">7</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Dano -->
+                    <div class="dusun-detail dusun-hidden" id="dusun-dano">
+                        <h3>Dusun Dano</h3>
+                        <div class="data-row-list">
+                            <div class="data-row">
+                                <span class="data-label">Jumlah Penduduk</span>
+                                <span class="data-value">1209</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Laki-laki</span>
+                                <span class="data-value">649</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Perempuan</span>
+                                <span class="data-value">560</span>
+                            </div>
+                            <div class="data-row">
+                                <span class="data-label">Jumlah RT</span>
+                                <span class="data-value">8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infografis Pendidikan (SD - S1) -->
+                <div class="infografis-detail-card tab-hidden" id="tab-pendidikan">
+                    <h2>Infografis Pendidikan</h2>
+                    <p class="infografis-disclaimer">
+                        Data Penduduk Desa Cisantana menurut tingkat pendidikan Tahun 2018
+                    </p>
+                    <div class="data-row-list">
+                        <div class="data-row">
+                            <span class="data-label">SD / Sederajat</span>
+                            <span class="data-value">4.282</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">SMP / Sederajat</span>
+                            <span class="data-value">528</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">SMA / SMK / Sederajat</span>
+                            <span class="data-value">263</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Diploma (D1 - D3)</span>
+                            <span class="data-value">117</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Sarjana (S1)</span>
+                            <span class="data-value">101</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Pascasarjana (S2 - S3)</span>
+                            <span class="data-value">11</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Infografis Profesi -->
+                <div class="infografis-detail-card tab-hidden" id="tab-profesi">
+                    <h2>Data Profesi</h2>
+                    <p class="infografis-disclaimer">
+                        Data Penduduk Desa Cisantana menurut mata pencaharian Tahun 2018
+                    </p>
+                    <div class="data-row-list">
+                        <div class="data-row">
+                            <span class="data-label">Petani</span>
+                            <span class="data-value">502</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Buruh Tani</span>
+                            <span class="data-value">655</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">PNS</span>
+                            <span class="data-value">105</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Pengrajin</span>
+                            <span class="data-value">71</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Pedagang</span>
+                            <span class="data-value">186</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Peternak</span>
+                            <span class="data-value">1.425</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Montir</span>
+                            <span class="data-value">4</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Tukang Kayu</span>
+                            <span class="data-value">22</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Tukang Batu</span>
+                            <span class="data-value">18</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">TNI</span>
+                            <span class="data-value">8</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Pensiunan PNS/TNI/POLRI</span>
+                            <span class="data-value">86</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Pengusaha Kecil/Menengah</span>
+                            <span class="data-value">12</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Dosen</span>
+                            <span class="data-value">4</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Guru</span>
+                            <span class="data-value">51</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">POLRI</span>
+                            <span class="data-value">5</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Seniman</span>
+                            <span class="data-value">8</span>
+                        </div>
+                        <div class="data-row">
+                            <span class="data-label">Karyawan Swasta</span>
+                            <span class="data-value">447</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-contact">
+                    <h4><a href="mailto:email@example.com">email@example.com</a></h4>
+                    <h4>082123456789</h4>
+                </div>
+                <div class="footer-address">
+                    <h4>
+                        Jalan Desa Cisantana No. 01, Cisantana<br />
+                        Kecamatan Cigugur, Kabupaten Kuningan<br />
+                        Jawa Barat 45552
+                    </h4>
+                </div>
+                <div class="footer-copyright">
+                    <p>© 2026 Pemerintah Desa Cisantana. All Rights Reserved.</p>
+                    <p>Dikembangkan sebagai bagian dari Tugas Akhir Mata Kuliah Web Design.</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

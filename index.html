@@ -16,6 +16,8 @@
         <link rel="stylesheet" href="css/navbar.css" />
         <link rel="stylesheet" href="css/hero.css" />
         <link rel="stylesheet" href="css/global.css" />
+        <link rel="stylesheet" href="css/mainpage.css" />
+        <link rel="stylesheet" href="css/footer.css" />
         <script src="script.js" defer></script>
         <title>Website Desa Cisantana</title>
     </head>
@@ -29,15 +31,15 @@
                 ☰
             </button>
             <div class="navbar-menu">
-                <a href="#Beranda">Beranda</a>
+                <a href="index.html">Beranda</a>
                 <div class="navbar-dropdown">
                     <a href="#Profile Desa">Profil Desa</a>
                     <div class="dropdown-content">
-                        <a href="#Sejarah Desa">Sejarah Desa</a>
-                        <a href="#Visi dan Misi">Visi dan Misi</a>
-                        <a href="#Wilayah Desa">Wilayah Desa</a>
-                        <a href="#Data Penduduk">Data Penduduk</a>
-                        <a href="#Struktur Pemerintahan Desa">Struktur Pemerintahan Desa</a>
+                        <a href="sejarahdesa.html">Sejarah Desa</a>
+                        <a href="visi-misi.html">Visi dan Misi</a>
+                        <a href="peta-wilayah.html">Wilayah Desa</a>
+                        <a href="data.html">Data Penduduk</a>
+                        <a href="strukturdesa.html">Struktur Pemerintahan Desa</a>
                     </div>
                 </div>
                 <div class="navbar-dropdown">
@@ -48,7 +50,7 @@
                         <a href="#Lembaga Wanita">Lembaga Wanita</a>
                     </div>
                 </div>
-                <a href="#Pelayanan">Pelayanan</a>
+                <a href="layanan.html">Pelayanan</a>
                 <a href="#Berita">Berita</a>
                 <a href="#Wisata">Wisata</a>
             </div>
@@ -58,12 +60,84 @@
                 <p>Selamat Datang di</p>
                 <h1>Desa Cisantana</h1>
                 <p>
-                    Desa Cisantana adalah desa yang terletak di wilayah kabupaten Ciamis, Jawa
+                    Desa Cisantana adalah desa yang terletak di wilayah kabupaten Kuningan, Jawa
                     Barat. Desa ini dikenal dengan keindahan alamnya yang memukau dan kehidupan
                     masyarakat yang harmonis.
                 </p>
             </div>
         </section>
-        <h1>MASIH PROSES</h1>
+        <main class="mainpage-content">
+            <section class="mainpage-about" id="tentang-desa">
+                <div class="mainpage-container">
+                    <span class="mainpage-label">Tentang Desa</span>
+                    <p>
+                        Desa Cisantana berada di Kecamatan Cigugur, Kabupaten Kuningan, Jawa Barat.
+                        Berada di kawasan kaki Gunung Ciremai, Cisantana dikenal dengan udara yang
+                        sejuk, pemandangan alam yang asri, serta kehidupan masyarakat yang dekat
+                        dengan pertanian, peternakan, pariwisata, dan budaya lokal.
+                    </p>
+                </div>
+            </section>
+
+            <section class="mainpage-news" id="Berita">
+                <div class="mainpage-container">
+                    <div class="mainpage-section-heading">
+                        <div>
+                            <span class="mainpage-eyebrow">Informasi Warga</span>
+                            <h2>Kabar Desa</h2>
+                            <p>Berita, pengumuman, dan informasi kegiatan masyarakat.</p>
+                        </div>
+                        <a class="mainpage-button" href="#Berita"
+                            >Lihat Semua Berita <span aria-hidden="true">→</span></a
+                        >
+                    </div>
+
+                    <div class="mainpage-news-grid">
+                        <article class="mainpage-news-card mainpage-news-empty">
+                            <span class="mainpage-card-label">Berita Desa</span>
+                            <h3>Berita terbaru</h3>
+                            <p class="mainpage-news-empty-title">
+                                Belum ada artikel yang ditampilkan di beranda.
+                            </p>
+                            <p class="mainpage-muted">
+                                Ringkasan berita desa akan muncul di sini setelah artikel
+                                diterbitkan.
+                            </p>
+                        </article>
+
+                        <aside class="mainpage-news-card mainpage-topics">
+                            <h3>Topik di halaman Berita</h3>
+                            <div class="mainpage-topic">
+                                <h4>Pengumuman</h4>
+                                <p>Informasi penting dan pemberitahuan untuk warga desa.</p>
+                            </div>
+                            <div class="mainpage-topic">
+                                <h4>Kegiatan warga</h4>
+                                <p>Kabar kegiatan dari lembaga dan masyarakat desa.</p>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-contact">
+                    <h4><a href="mailto:email@example.com">email@example.com</a></h4>
+                    <h4>082123456789</h4>
+                </div>
+                <div class="footer-address">
+                    <h4>
+                        Jalan Desa Cisantana No. 01, Cisantana<br />
+                        Kecamatan Cigugur, Kabupaten Kuningan<br />
+                        Jawa Barat 45552
+                    </h4>
+                </div>
+                <div class="footer-copyright">
+                    <p>© 2026 Pemerintah Desa Cisantana. All Rights Reserved.</p>
+                    <p>Dikembangkan sebagai bagian dari Tugas Akhir Mata Kuliah Web Design.</p>
+                </div>
+            </div>
+        </footer>
     </body>
 </html>
