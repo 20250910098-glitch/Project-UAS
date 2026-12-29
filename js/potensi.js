@@ -1,10 +1,3 @@
-// ============================================================================
-// Script Modul Potensi & Wisata Desa Cisantana (jQuery)
-// Mengacu pada gaya penulisan pweb5 (Latihan_05_*.js / Tugas_05.js)
-// dan pweb6 (Tugas_latihan.html): $(document).ready, function biasa,
-// komentar bernomor, tanpa backtick, arrow function, atau ternary.
-// ============================================================================
-
 $(document).ready(function () {
     // 1. Data detail lengkap untuk isi modal pop-up (dikunci berdasarkan id kartu)
     const detailPotensi = {

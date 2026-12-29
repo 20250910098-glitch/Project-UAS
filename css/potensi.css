@@ -1,23 +1,16 @@
-/* ==========================================================================
-   CSS Khusus Halaman Potensi & Wisata Desa Cisantana
-   Gaya penulisan mengacu pada pweb3, pweb4 (Tugas_04/style.css),
-   pweb5 (Tugas_05.css), dan pweb6 (styles.css / Tugas_latihan.html).
-   Urutan muat: Bootstrap 5 -> css/navbar.css -> css/global.css -> css/potensi.css
-   ========================================================================== */
-
 /* ===== 1. PENJAGA NAVBAR TIM DARI BOOTSTRAP 5 ===== */
-body > .navbar {
+body>.navbar {
     flex-wrap: nowrap;
 }
 
-body > .navbar .navbar-menu > a[aria-current="page"] {
+body>.navbar .navbar-menu>a[aria-current="page"] {
     background-color: #777b52;
     border-color: #545536;
     color: #ffffff;
 }
 
 @media (max-width: 768px) {
-    body > .navbar .navbar-menu {
+    body>.navbar .navbar-menu {
         z-index: 1001;
     }
 }
